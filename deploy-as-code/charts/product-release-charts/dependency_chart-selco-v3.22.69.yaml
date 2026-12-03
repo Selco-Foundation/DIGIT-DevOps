@@ -24,7 +24,7 @@ modules:
       ingestion-service: v3.22.69-a2c4695589bc4ca6c91ba1832ccadb0ee026bd95
       project: v3.15.39-751350e850072634ceb2c049a06588de388891a4
       vendor-registry: v3.20.58-3b3024a76e3d7b6297ad289aee8bec52b171b900
-      installation-qc: v3.21.66-f637ce3ab50223db0b0a2abd0c34d681ccef0d83
+      installation-qc: main-3da4469f8d0dc673707ef976b08c9081fc531fcc
       pdf-service: pdf-2.9-lts-a17e8ebea8-48
       workbench-ui: v3.3.7-73d0cc3be378c4495e6f7d7162b2c5d8c1951487
       rms-service: v3.20.65-534a9672ae7f7441131c7dfeef5cbce5437466b3
