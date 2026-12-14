@@ -217,7 +217,11 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: workbench-ui
-  installed: true
-  <<: *default
+# - name: workbench-ui
+#   installed: true
+#   <<: *default
+
+# - name: translation-service
+#   installed: true
+#   <<: *default
 
