@@ -137,3 +137,6 @@ secrets:
   docker-secret:
     name: docker-secret
     namespace: core-dev
+  translation-service:
+    name: translation-service
+    namespace: core-dev

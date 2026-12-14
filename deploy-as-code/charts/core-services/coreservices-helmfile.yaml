@@ -204,6 +204,10 @@ releases:
 #    installed: true
 #    <<: *default
 
-  - name: bulk-indexer
-    installed: true
-    <<: *default
+#  - name: bulk-indexer
+#    installed: true
+#    <<: *default
+
+# - name: translation-service
+#   installed: true
+#   <<: *default
