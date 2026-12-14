@@ -9,6 +9,7 @@ configmaps:
       db-name: "selcodevuatdb" ## Add db-name
       db-url: "jdbc:postgresql://selco-prod-db.c1yks4g2c2zp.ap-south-1.rds.amazonaws.com/selcodevuatdb"
       db-otel-url: "jdbc:otel:postgresql://selco-prod-db.c1yks4g2c2zp.ap-south-1.rds.amazonaws.com/selcodevuatdb"
+      domain: e4h-dev.selcofoundation.org
       es-host: "elasticsearch-data.backbone-dev"
       es-indexer-host: "https://elasticsearch-data.backbone-dev:9200/"
       kafka-brokers: "kafka-kraft-controller-headless.backbone-dev:9092"
