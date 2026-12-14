@@ -23,6 +23,7 @@ persistence:
 
 translation-provider-default: "BHASHINI"
 translation-provider-overrides: ""
+translation-locales: "ka_IN:kn,or_IN:or,mr_IN:mr,gu_IN:gu,lus_IN:lus"
 
 env: |
   - name: SERVER_PORT
@@ -40,3 +41,5 @@ env: |
       secretKeyRef:
         name: translation-service
         key: bhashini-inference-key
+  - name: TRANSLATION_LOCALES
+    value: {{ index .Values "translation-locales" | quote }}
