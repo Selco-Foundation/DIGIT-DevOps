@@ -44,13 +44,13 @@ releases:
 #    installed: true
 #    <<: *default
 
-- name: egov-hrms
+# - name: egov-hrms
+#   installed: true
+#   <<: *default
+
+- name: egov-indexer
   installed: true
   <<: *default
-
-#  - name: egov-indexer # Replace with your desired namespace
-#    installed: true
-#    <<: *default
 
 #  - name: egov-notification-sms # Replace with your desired namespace
 #    installed: true
@@ -84,9 +84,9 @@ releases:
 #    installed: true
 #    <<: *default
 
-- name: digit-ui
-  installed: true
-  <<: *default
+# - name: digit-ui
+#   installed: true
+#   <<: *default
 
 #
 #  - name: workbench-ui # Replace with your desired namespace
@@ -109,21 +109,21 @@ releases:
   installed: true
   <<: *default
 
-- name: inbox
-  installed: true
-  <<: *default
+# - name: inbox
+#   installed: true
+#   <<: *default
 
 # - name: processor-services # Replace with your desired namespace
 #   installed: true
 #   <<: *default
 
-- name: vendor-registry
-  installed: true
-  <<: *default
+# - name: vendor-registry
+#   installed: true
+#   <<: *default
 
-- name: asset-registry
-  installed: true
-  <<: *default
+# - name: asset-registry
+#   installed: true
+#   <<: *default
 
 # - name: ingestion-service # Replace with your desired namespace
 #   installed: true
@@ -137,33 +137,33 @@ releases:
 #    installed: true
 #    <<: *default
 #
-#  - name: facility-service  # Replace with your desired namespace
-#    installed: true
-#    <<: *default
+- name: facility-service
+  installed: true
+  <<: *default
 
 #  - name: project # Replace with your desired namespace
 #    installed: true
 #    <<: *default
 
-- name: installation-qc
-  installed: true
-  <<: *default
+# - name: installation-qc
+#   installed: true
+#   <<: *default
 
-- name: field-planner
-  installed: true
-  <<: *default
+# - name: field-planner
+#   installed: true
+#   <<: *default
 
-- name: field-planner-activity
-  installed: true
-  <<: *default
+# - name: field-planner-activity
+#   installed: true
+#   <<: *default
 
 # - name: pdf-service
 #   installed: true
 #   <<: *default
 
-- name: amc-service
-  installed: true
-  <<: *default
+# - name: amc-service
+#   installed: true
+#   <<: *default
 
 # - name: rms-service
 #   installed: true
