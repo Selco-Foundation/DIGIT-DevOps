@@ -133,17 +133,13 @@ releases:
   installed: true
   <<: *default
 
-- name: processor-services
-  installed: true
-  <<: *default
-
 - name: facility-service
   installed: true
   <<: *default
 
-#  - name: project
-#    installed: true
-#    <<: *default
+- name: project
+  installed: true
+  <<: *default
 
 # - name: installation-qc
 #   installed: true
