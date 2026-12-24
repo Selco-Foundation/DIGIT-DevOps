@@ -101,70 +101,70 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: im-services
-  installed: true
-  <<: *default
-
-- name: im-services-analytics
-  installed: true
-  <<: *default
-
-- name: inbox
-  installed: true
-  <<: *default
-
-- name: processor-services
-  installed: true
-  <<: *default
-
-- name: vendor-registry
-  installed: true
-  <<: *default
-
-- name: asset-registry
-  installed: true
-  <<: *default
-
-- name: ingestion-service
-  installed: true
-  <<: *default
-
-- name: boundary-service
-  installed: true
-  <<: *default
-
-- name: facility-service
-  installed: true
-  <<: *default
-
-- name: project
-  installed: true
-  <<: *default
-
-# - name: installation-qc
+# - name: im-services
 #   installed: true
 #   <<: *default
 
-# - name: field-planner
+# - name: im-services-analytics
 #   installed: true
 #   <<: *default
 
-# - name: field-planner-activity
+# - name: inbox
 #   installed: true
 #   <<: *default
+
+# - name: processor-services
+#   installed: true
+#   <<: *default
+
+# - name: vendor-registry
+#   installed: true
+#   <<: *default
+
+# - name: asset-registry
+#   installed: true
+#   <<: *default
+
+# - name: ingestion-service
+#   installed: true
+#   <<: *default
+
+# - name: boundary-service
+#   installed: true
+#   <<: *default
+
+# - name: facility-service
+#   installed: true
+#   <<: *default
+
+# - name: project
+#   installed: true
+#   <<: *default
+
+- name: installation-qc
+  installed: true
+  <<: *default
+
+- name: field-planner
+  installed: true
+  <<: *default
+
+- name: field-planner-activity
+  installed: true
+  <<: *default
 
 # - name: pdf-service
 #   installed: true
 #   <<: *default
 
-# - name: amc-service
-#   installed: true
-#   <<: *default
+- name: amc-service
+  installed: true
+  <<: *default
 
-# - name: rms-service
-#   installed: true
-#   <<: *default
+- name: rms-service
+  installed: true
+  <<: *default
 
-#  - name: bulk-indexer
-#    installed: true
-#    <<: *default
+- name: bulk-indexer
+  installed: true
+  <<: *default
