@@ -125,9 +125,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: ingestion-service
-#   installed: true
-#   <<: *default
+- name: ingestion-service
+  installed: true
+  <<: *default
 
 # - name: boundary-service
 #   installed: true
@@ -157,14 +157,14 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: amc-service
-  installed: true
-  <<: *default
+# - name: amc-service
+#   installed: true
+#   <<: *default
 
-- name: rms-service
-  installed: true
-  <<: *default
+# - name: rms-service
+#   installed: true
+#   <<: *default
 
-- name: bulk-indexer
-  installed: true
-  <<: *default
+# - name: bulk-indexer
+#   installed: true
+#   <<: *default
