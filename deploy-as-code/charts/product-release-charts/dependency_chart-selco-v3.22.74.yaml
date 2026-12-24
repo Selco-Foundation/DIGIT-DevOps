@@ -38,7 +38,7 @@ modules:
       im-services: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
       digit-ui: v3.22.72-2789deae4880d533e2d8a2c2a5331795d242086e
       inbox: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
-      egov-mdms-service: v2.9.2-4a60f20
+      egov-mdms-service: security-java4shell-cve-2026-114938-1f87b00
       egov-notification-sms: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
       egov-notification-mail: security-java4shell-cve-2026-114938-1f87b00
       audit-service: security-java4shell-cve-2026-114938-1f87b00
