@@ -1,0 +1,55 @@
+version: v3.21.68
+modules:
+  - name: backbone-dev
+    services:
+      - kafka-kraft
+      - elasticsearch-data
+      - elasticsearch-master
+      - kibana
+      - cert-manager
+      - ingress-nginx
+      - minio
+      - playground
+      - redis
+      - pgadmin
+  - name: core-dev
+    dependencies:
+      - "backbone-dev"
+    services:
+      bulk-indexer: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      amc-service: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      asset-registry: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      field-planner-activity: v3.22.76-8c9c5b6553904fa11213ff88d6035bf2e2f14712
+      field-planner: v3.22.76-8c9c5b6553904fa11213ff88d6035bf2e2f14712
+      ingestion-service: v3.22.76-8c9c5b6553904fa11213ff88d6035bf2e2f14712
+      project: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      vendor-registry: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      installation-qc: v3.22.76-8c9c5b6553904fa11213ff88d6035bf2e2f14712
+      pdf-service: pdf-2.9-lts-a17e8ebea8-48
+      workbench-ui: v3.3.7-73d0cc3be378c4495e6f7d7162b2c5d8c1951487
+      rms-service: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      boundary-service: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      facility-service: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      egov-hrms: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      egov-filestore: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      egov-workflow-v2: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      im-services-analytics: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      processor-services: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      im-services: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      digit-ui: v3.22.72-2789deae4880d533e2d8a2c2a5331795d242086e
+      inbox: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      egov-mdms-service: security-java4shell-cve-2026-114938-1f87b00
+      egov-notification-sms: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      egov-notification-mail: security-java4shell-cve-2026-114938-1f87b00
+      audit-service: security-java4shell-cve-2026-114938-1f87b00
+      egov-accesscontrol: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      egov-enc-service: security-java4shell-cve-2026-114938-1f87b00
+      egov-idgen: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      egov-indexer: security-java4shell-cve-2026-114938-1f87b00
+      egov-localization: security-java4shell-cve-2026-114938-1f87b00
+      egov-location: security-java4shell-cve-2026-114938-1f87b00
+      egov-otp: security-java4shell-cve-2026-114938-1f87b00
+      egov-persister: security-java4shell-cve-2026-114938-1f87b00
+      egov-user: v3.22.75-73269a3e9ca5f444004fd6360394d016d04be0a3
+      gateway: v3.22.74-4b8aa017f84495b16f36019b86b270fe29bb95cb
+      user-otp: security-java4shell-cve-2026-114938-1f87b00
