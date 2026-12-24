@@ -12,73 +12,73 @@ templates:
       - ../environments/{{ requiredEnv "HELMFILE_ENV" }}.yaml
 
 releases:
-- name: egov-accesscontrol
-  installed: true
-  <<: *default
+# - name: egov-accesscontrol
+#   installed: true
+#   <<: *default
 
-- name: audit-service
-  installed: true
-  <<: *default
+# - name: audit-service
+#   installed: true
+#   <<: *default
 
 - name: egov-enc-service
   installed: true
   <<: *default
 
-- name: egov-filestore
-  installed: true
-  <<: *default
+# - name: egov-filestore
+#   installed: true
+#   <<: *default
 
 - name: egov-idgen
   installed: true
   <<: *default
 
-- name: egov-localization
-  installed: true
-  <<: *default
-
-- name: egov-location
-  installed: true
-  <<: *default
-
-- name: egov-mdms-service
-  installed: true
-  <<: *default
-
-- name: egov-hrms
-  installed: true
-  <<: *default
-
-- name: egov-indexer
-  installed: true
-  <<: *default
-
-# - name: egov-notification-sms
+# - name: egov-localization
 #   installed: true
 #   <<: *default
 
-#  - name: egov-notification-mail
-#    installed: true
-#    <<: *default
-
-# - name: egov-user
+# - name: egov-location
 #   installed: true
 #   <<: *default
 
-#  - name: egov-otp
-#    installed: true
-#    <<: *default
-#
-# - name: egov-persister
+# - name: egov-mdms-service
 #   installed: true
 #   <<: *default
 
-#- name: egov-workflow-v2
-#  installed: true
-#  <<: *default
+# - name: egov-hrms
+#   installed: true
+#   <<: *default
 
-#  - name: user-otp
-#    installed: true
-#    <<: *default
+# - name: egov-indexer
+#   installed: true
+#   <<: *default
+
+- name: egov-notification-sms
+  installed: true
+  <<: *default
+
+- name: egov-notification-mail
+  installed: true
+  <<: *default
+
+- name: egov-user
+  installed: true
+  <<: *default
+
+- name: egov-otp
+  installed: true
+  <<: *default
+
+- name: egov-persister
+  installed: true
+  <<: *default
+
+- name: egov-workflow-v2
+  installed: true
+  <<: *default
+
+- name: user-otp
+  installed: true
+  <<: *default
 
 #  - name: configmaps
 #    installed: true
@@ -97,9 +97,9 @@ releases:
 #    installed: true
 #    <<: *default
 
-#  - name: gateway
-#    installed: true
-#    <<: *default
+- name: gateway
+  installed: true
+  <<: *default
 
 # - name: im-services
 #   installed: true
