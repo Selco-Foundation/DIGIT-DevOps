@@ -15,7 +15,7 @@ initContainers:
     enabled: true
     schemaTable: "egov_idgen_schema"
     image:
-      repository: "egovio/egov-idgen-db"
+      repository: "selcohub/egov-idgen-db"
       tag: core-2.9-lts-mvn-check-c33cfe45ab-7
 
 # Container Configs
