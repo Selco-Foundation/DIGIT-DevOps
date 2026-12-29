@@ -92,5 +92,7 @@ env: |
       secretKeyRef:
         name: rms-api-token
         key: token
+  - name: RMS_INVERTER_SHUTDOWN_TICKET_PAUSED
+    value: "true"
 
 
