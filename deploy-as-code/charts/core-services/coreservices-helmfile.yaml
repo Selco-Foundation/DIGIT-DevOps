@@ -125,9 +125,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: ingestion-service
-  installed: true
-  <<: *default
+# - name: ingestion-service
+#   installed: true
+#   <<: *default
 
 # - name: boundary-service
 #   installed: true
@@ -141,17 +141,17 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: installation-qc
-  installed: true
-  <<: *default
+# - name: installation-qc
+#   installed: true
+#   <<: *default
 
-- name: field-planner
-  installed: true
-  <<: *default
+# - name: field-planner
+#   installed: true
+#   <<: *default
 
-- name: field-planner-activity
-  installed: true
-  <<: *default
+# - name: field-planner-activity
+#   installed: true
+#   <<: *default
 
 # - name: pdf-service
 #   installed: true
@@ -161,9 +161,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: rms-service
-#   installed: true
-#   <<: *default
+- name: rms-service
+  installed: true
+  <<: *default
 
 # - name: bulk-indexer
 #   installed: true
